@@ -18,15 +18,13 @@ It is one small pure Python module with type hints and no dependencies.
 
 ## Install
 
-The package is not on PyPI yet. For now, install it from a copy of this repository:
-
 ```console
-pip install .
+pip install backports.frozendict
 ```
 
 ## Use it in a library
 
-Once it is on PyPI, ask for it only where it is needed:
+Ask for it only on the versions that need it:
 
 ```toml
 dependencies = ['backports.frozendict; python_version < "3.15"']
@@ -70,4 +68,4 @@ if you want to move to the built-in later without changes. Both can be installed
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Licensed under the [MIT licence](LICENSE).
+See [CONTRIBUTING.md](https://github.com/blazze-dev/backports.frozendict/blob/main/CONTRIBUTING.md). Licensed under the [MIT licence](https://github.com/blazze-dev/backports.frozendict/blob/main/LICENSE).
