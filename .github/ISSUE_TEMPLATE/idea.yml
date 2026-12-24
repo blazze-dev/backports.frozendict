@@ -1,0 +1,17 @@
+name: Idea
+description: Suggest an improvement to the docs, type hints or packaging
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: This package copies Python 3.15's frozendict exactly, so new methods belong in Python itself.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
