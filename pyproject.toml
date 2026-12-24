@@ -22,6 +22,10 @@ classifiers = [
   "Typing :: Typed",
 ]
 
+[project.urls]
+Source = "https://github.com/blazze-dev/backports.frozendict"
+Issues = "https://github.com/blazze-dev/backports.frozendict/issues"
+
 [dependency-groups]
 dev = [
   "mypy>=1.15",
